@@ -1,33 +1,43 @@
 # Little Stars Preschool Digital Services System
+
 ## Project Description
+
 The Little Stars Preschool Digital Services System is a web-based application developed to support the online services and administrative activities of Little Stars Preschool.
+
 The system provides a platform where parents can apply for student admission, visitors can view school information and events, and prospective employees can apply for available job opportunities. It also provides an administrative section for managing website content.
+
 The application was developed using PHP, MySQL, HTML, CSS, and JavaScript.
+
 ## Main Features
+
 ### Public Website
 - Home page with website navigation.
 - About page containing school information.
 - Gallery for displaying school photographs.
 - School calendar for publishing events.
 - Careers page for displaying available vacancies.
+
 ### Student Admission
 - Online admission application form.
 - Collection of parent and child information.
 - Upload of proof-of-payment documents.
 - Storage of admission applications in the database.
-- Email notifications to the administrator and applicant.
+- Automatic email notifications to the administrator and applicant.
+
 ### Employment Applications
 - Display of available job opportunities.
 - Online employment application form.
 - Upload of CVs, identification documents, and certificates.
 - Storage of employment application records.
-- Email notifications with supporting application documents.
+- Automatic email notifications with supporting application documents.
+
 ### Administrative Section
 - Administrator login and logout.
 - Administrative dashboard.
 - Adding, editing, updating, and deleting job postings.
 - Adding, editing, updating, and deleting calendar events.
 - Uploading and deleting gallery images.
+
 ## Technologies Used
 - PHP
 - MySQL
@@ -40,20 +50,13 @@ The application was developed using PHP, MySQL, HTML, CSS, and JavaScript.
 - XAMPP
 
 ## Database
-The application uses a MySQL database named `preschool`.
 
-The database contains the following tables:
-
-- `admin`
-- `calendar`
-- `gallery`
-- `jobs`
-- `applications`
-- `job_applications`
+The application uses a MySQL database named `preschool`. The database contains the following tables: `admin`, `calendar`, `gallery`, `jobs`, `applications`, and `job_applications`.
 
 The database connection is configured in `config/config.php`.
 
 ## Installation
+
 1. Install XAMPP on your computer.
 2. Clone or download this repository.
 3. Copy the project folder into the XAMPP `htdocs` directory.
@@ -70,20 +73,18 @@ Open the following address in your browser:
 `http://localhost/Little-Stars/`
 
 ## Email Configuration
-The application uses PHPMailer to send emails through Gmail SMTP.
 
-A Gmail App Password is required for SMTP authentication. Email credentials should be stored securely and should never be uploaded to GitHub.
+The application uses PHPMailer to send emails through Gmail SMTP. A Gmail App Password is required for SMTP authentication. Email credentials should be stored securely and should never be uploaded to GitHub.
 
 ## Security
-The administrative section uses PHP sessions to restrict access to authorised users.
 
-The application also uses file uploads and database operations to process admission and employment applications.
+The administrative section uses PHP sessions to restrict access to authorised users. The application also uses file uploads and database operations to process admission and employment applications.
 
 Additional security measures, including stronger password protection, CSRF protection, and improved access controls, can be implemented in future versions.
 
 ## Future Improvements
-Possible future improvements include:
 
+Possible future improvements include:
 - Parent and guardian accounts.
 - Student records management.
 - Staff management.
